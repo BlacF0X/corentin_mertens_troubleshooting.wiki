@@ -36,7 +36,7 @@ pour corriger ce problème il suffit d'écrire les zones dans le fichier de conf
 
 # preuve de fonctionnement
 
-après avoir relancé les différent services nous pouvons faire un ping vers www.woodytoys.lab
+après avoir relancé les différent services nous pouvons faire un ping vers 'www.woodytoys.lab'
 
 ![#7](https://github.com/user-attachments/assets/4eb904bb-8841-422b-8f0e-2465cb4cc51f)
 
