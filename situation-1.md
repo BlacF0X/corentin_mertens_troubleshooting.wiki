@@ -1,6 +1,6 @@
 # Detection du problème
 
-la première chose a faire est de tester si un simple ping vers www.woodytoys.lab fonctionne
+la première chose a faire est de tester si un simple ping vers 'www.woodytoys.lab' fonctionne
 
 ![#1](https://github.com/user-attachments/assets/c56b24d6-66e3-48b3-b8a0-e01726a86276)
 
@@ -48,7 +48,7 @@ une fois les corrections appliquées et les différents services redémarrés
 
 # preuve de fonctionnement
 
-A présent on peut tester le ping vers www.woodytoys.lab 
+A présent on peut tester le ping vers 'www.woodytoys.lab'
 
 ![#9](https://github.com/user-attachments/assets/1cdc80f3-c58b-4efb-8974-f5848eb256c1)
 
