@@ -24,9 +24,29 @@ ont peut voir que c'est le cas
 
 allons voir du coté du fichier de configuration du resolveur
 
-# origine du problème
+# explication du problème
 
-on peut voir dans le fichier du resolveur que les zones ne sont tout simplement pas ecrites
+on peut voir dans le fichier du resolveur que les zones ne sont tout simplement pas ecrites donc la requet du poste de direction n'est pas redigirer vers le SOA
+
+# correction du problème
+
+pour corriger ce problème il suffit d'écrire les zones dans le fichier de configuration du resolveur
+
+![#4](https://github.com/user-attachments/assets/2be28047-a2f2-41e5-b5aa-72ea6789f0f3)
+
+# preuve de fonctionnement
+
+après avoir relancé les différent services nous pouvons faire un ping vers www.woodytoys.lab
+
+![#7](https://github.com/user-attachments/assets/4eb904bb-8841-422b-8f0e-2465cb4cc51f)
+
+le ping fonctionne et verifions aussi des dig en direct et en inverse
+
+![#5](https://github.com/user-attachments/assets/de555f8f-8208-4396-9a57-dc4e67d08599)
+
+![#6](https://github.com/user-attachments/assets/28484498-c344-4368-8b37-a943d36aba8b)
+
+on peut voir que tout fonctionne
 
 
 
