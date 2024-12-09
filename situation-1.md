@@ -36,6 +36,8 @@ si on regarde dans le fichier named.conf
 
 on peut voir que dans les options que pour la partie allow-recursion c'est l'adresse 192.168.1.0/24 qui est enregistré alors que ca devrait etre l'adresse 192.168.0.0/24
 
+# explication du problème
+
 Allow-recursion permet de définir les adresses ip qui peuvent faire de la requêtes. Dans ce cas ci l'adresse notée ne fait pas partie du réseau donc ca ne fonctionne pas et le poste de direction ne peut pas faire de requête
 
 # correction du problème
