@@ -8,7 +8,7 @@ On peut voir que le ping ne marche pas du a un 'name resolution'
 
 le problème vient donc très probablement du resolveur
 
-## verifications et recherche de l'origine du problème
+# verifications et recherche de l'origine du problème
 
 regardons déja si le resolveur a une adresse ip avec ifconfig
 
@@ -28,7 +28,7 @@ On peut voir dans le warning qu'il y a une requete pour de la recursion mais qu'
 
 le problème vient donc probablement du fichier de configuration
 
-## origine du problème
+# origine du problème
 
 si on regarde dans le fichier named.conf
 
@@ -38,13 +38,13 @@ on peut voir que dans les options que pour la partie allow-recursion c'est l'adr
 
 Allow-recursion permet de définir les adresses ip qui peuvent faire de la requêtes. Dans ce cas ci l'adresse notée ne fait pas partie du réseau donc ca ne fonctionne pas et le poste de direction ne peut pas faire de requête
 
-## correction du problème
+# correction du problème
 
 une fois les corrections appliquées et les différents services redémarrés
 
 ![#8](https://github.com/user-attachments/assets/616e8f1a-d7b7-4d23-a600-4b459a08fb3d)
 
-## preuve de fonctionnement
+# preuve de fonctionnement
 
 A présent on peut tester le ping vers www.woodytoys.lab 
 
