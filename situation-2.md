@@ -38,7 +38,7 @@ le resolveur ecoute bien sur les bon port et via les bonnes adresses
 
 pour le soa cependant, on voit qu'il n'ecoute pas sur le port 53 de l'adresse 192.168.0.3
 
-le problème vient donc probablement du fichier de configuration du resolveur
+le problème vient donc probablement du fichier de configuration du SOA
 
 lorsque l'on regarde le fichier de configuration on peut voir qu'effectivement dans le listen du resolveur, il n'ecoute que sur l'adresse de bouclage
 
