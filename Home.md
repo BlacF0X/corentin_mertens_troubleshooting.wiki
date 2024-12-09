@@ -4,4 +4,10 @@ voici la resolutions des différentes situation de troubleshooting en Admin:
 
 - [situation 2](https://github.com/BlacF0X/corentin_mertens_troubleshooting/wiki/situation-2)
 
-- 
+- [situation 3](https://github.com/BlacF0X/corentin_mertens_troubleshooting/wiki/situation-3)
+
+Mertens corentin 
+
+2TL2
+
+09/12/2024
