@@ -6,7 +6,7 @@ PS : J'ai mis www.woodytoys.lab entre guillemet pour eviter les liens, mais dans
 
 - [situation 2](https://github.com/BlacF0X/corentin_mertens_troubleshooting/wiki/situation-2)
 
-- [situation 3](https://github.com/BlacF0X/corentin_mertens_troubleshooting/wiki/situation-3) (retravaillé)
+- [situation 3](https://github.com/BlacF0X/corentin_mertens_troubleshooting/wiki/situation-3) (modifiée)
 
 Mertens corentin 
 
